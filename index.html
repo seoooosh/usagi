@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4F4F1">
+<meta name="format-detection" content="telephone=no">
+<title>우라! 우사기어 번역기</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="viewport" id="viewport">
+  <main class="stage" id="stage">
+    <p class="decor d1" aria-hidden="true">우라<span class="dash">-</span></p>
+    <p class="decor d2" aria-hidden="true">이야</p>
+    <p class="decor d3" aria-hidden="true">야하</p>
+
+    <div class="tama-fallback" aria-hidden="true"></div>
+    <img class="tama" id="tama" alt="노란 우사기 다마고치" width="402" height="610" decoding="async" src="assets/tamagotchi.webp">
+
+    <div class="lcd" aria-live="polite" aria-atomic="true">
+      <p class="lcd-text" id="lcdText">우라!</p>
+      <canvas class="lcd-pix" id="lcdPix" width="50" height="49" aria-hidden="true"></canvas>
+    </div>
+    <canvas class="lcd-egg" id="lcdEgg" width="336" height="320" aria-hidden="true"></canvas>
+    <p class="lcd-text lcd-measure" id="lcdMeasure" aria-hidden="true"></p>
+    <button type="button" class="egg-btn egg1" id="btnEgg" aria-label="왼쪽 버튼"></button>
+    <button type="button" class="egg-btn egg2" id="btnEgg2" aria-label="가운데 버튼"></button>
+    <button type="button" class="egg-btn egg3" id="btnEgg3" aria-label="오른쪽 버튼"></button>
+
+    <div class="examples" id="examples" role="group" aria-label="예시 문장"></div>
+
+    <label class="input-box">
+      <span class="sr-only">번역할 한국어 문장</span>
+      <textarea id="input" rows="2" maxlength="200" enterkeyhint="go" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="한국어 문장을 입력해 줘"></textarea>
+    </label>
+
+    <button type="button" class="btn btn-translate" id="btnTranslate">번역하기</button>
+    <button type="button" class="btn btn-reset" id="btnReset">초기화</button>
+  </main>
+</div>
+
+<script src="js/engine.js"></script>
+<script src="js/eggs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
