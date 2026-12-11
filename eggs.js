@@ -93,7 +93,7 @@ var LcdEggs = (function () {
   /* 01 — 푸딩 댄스: 원본 도트 ≈10.5px × 0.72 = LCD 내부 약 7.6px */
   var JIGGLE = [-2, -1, 1, 2, 1, -1];
   var pudding = makeDance({
-    src: 'assets/sprites/pudding-dance.png', cw: 280, ch: 430, split: 310, scale: 0.72, total: 40,
+    src: 'pudding-dance.png', cw: 280, ch: 430, split: 310, scale: 0.72, total: 40,
     script: function (g, f) {
       var SPIN = [0, 1, 2, 3, 5, 6];
       if (f < 4) { if (f % 2 === 1) g.bottom(0, 0); return; }                 // 푸딩 깜빡이며 등장
@@ -139,7 +139,7 @@ var LcdEggs = (function () {
     return 225;
   }
   var wand = makeDance({
-    src: 'assets/sprites/wand.png', cw: 340, ch: 350, scale: 0.89, total: 40, bottomPad: 4, offsetX: 14,   // 지팡이가 LCD 밖으로 잘리지 않게 살짝 오른쪽
+    src: 'wand.png', cw: 340, ch: 350, scale: 0.89, total: 40, bottomPad: 4, offsetX: 14,   // 지팡이가 LCD 밖으로 잘리지 않게 살짝 오른쪽
     script: function (g, f) {
       if (f < 4) { if (f % 2 === 1) { g.whole(0, 0, 0); drawWand(g, 125, 0); } return; }   // 깜빡이며 등장
       var oy = 0, tile = 0;
@@ -159,7 +159,7 @@ var LcdEggs = (function () {
   /* 03 — 트리 빙글빙글 & 대시: 원본 도트 ≈8.5px × 0.89 (01·02와 같은 도트 크기)
      색이 있는 원본을 미리 LCD 3톤(외곽선·몸통·볼)으로 변환해 둔 247×300 칸 */
   var tree = makeDance({
-    src: 'assets/sprites/tree.png', cw: 247, ch: 300, scale: 1, prescaled: true, total: 40, bottomPad: 4,
+    src: 'tree.png', cw: 247, ch: 300, scale: 1, prescaled: true, total: 40, bottomPad: 4,
     script: function (g, f) {
       var SPIN = [0, 1, 2, 3, 4];                                            // 정면 → ¾ → 옆 → 뒤 → 뒤(흔들)
       if (f < 4) { if (f % 2 === 1) g.whole(0, 0, 0); return; }               // 깜빡이며 등장
